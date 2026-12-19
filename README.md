@@ -46,7 +46,11 @@ Eine Webanwendung mit **Laravel 13** und **MySQL**, in der Mitarbeiter IT-Proble
 * Oberfläche komplett auf Deutsch
 * Automatisierte Tests
 
-➡️ Repository: *folgt in Kürze*
+<p align="center">
+  <a href="https://github.com/HaithamTaima/helpdesk"><img src="https://github.com/HaithamTaima/helpdesk/raw/main/docs/screenshots/uebersicht.png" alt="Helpdesk – Übersicht" width="800"></a>
+</p>
+
+➡️ **Repository:** [github.com/HaithamTaima/helpdesk](https://github.com/HaithamTaima/helpdesk)
 
 ---
 
